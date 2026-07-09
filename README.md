@@ -31,7 +31,7 @@ flowchart TD
     style J fill:#ff4444,stroke:#333,stroke-width:2px,color:#fff
     style N fill:#4caf50,stroke:#333,stroke-width:2px,color:#fff
     style M fill:#ff9800,stroke:#333,stroke-width:2px,color:#fff
-`` `
+```
 
 ## Features
 - User registration with BCrypt password hashing
